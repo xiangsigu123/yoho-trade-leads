@@ -1,0 +1,4 @@
+﻿company,country,city,website,email,hs_code,import_value_usd,lat,lng,source,evidence,notes
+Sample Buyer A Ltd,US,New York,https://example.com,,7117,1200000,40.7128,-74.0060,SAMPLE ONLY - replace with licensed data,verified,Fictional record for format demonstration only
+Sample Buyer B GmbH,DE,Berlin,https://example.org,,7117,300000,52.5200,13.4050,SAMPLE ONLY - replace with licensed data,self_reported,Fictional record for format demonstration only
+Sample Buyer C Ltd,GB,London,,,,7117,,,SAMPLE ONLY - replace with licensed data,unverified,Fictional record for format demonstration only
